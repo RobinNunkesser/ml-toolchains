@@ -1,0 +1,20 @@
+digraph G {
+    rankdir="TB"
+    bgcolor="transparent"
+    fontcolor="white"
+    node [fontcolor="white", color="white", style="filled", fillcolor="#2a2a2a"]
+    edge [fontcolor="white", color="white"]
+    l0 [shape=box,label=-0.55];
+    l1 [shape=box,label=0.54];
+    l2 [shape=box,label=-0.61];
+    l3 [shape=box,label=0.03];
+    n0 [shape=plain,label=<Feature4<br/>0.50>];
+    n1 [shape=plain,label=<Feature9<br/>0.50>];
+    n2 [shape=plain,label=<Feature2<br/>0.50>];
+    n0 -> l0 [label="<="];
+    n0 -> n1 [label=">"];
+    n1 -> l1 [label="<="];
+    n1 -> n2 [label=">"];
+    n2 -> l2 [label="<="];
+    n2 -> l3 [label=">"];
+}

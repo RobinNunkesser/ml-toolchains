@@ -1,0 +1,25 @@
+{
+  "dataset": "iris",
+  "task": "predict petal length from sepal length",
+  "split": "train=70% / test=30% (random_state=42)",
+  "manual_baseline": {
+    "rmse": 0.9097771253717492,
+    "mae": 0.7278048302298183,
+    "r2": 0.7545375840776993
+  },
+  "sklearn_linear_regression": {
+    "rmse": 0.9097771253717499,
+    "mae": 0.7278048302298188,
+    "r2": 0.7545375840776989
+  },
+  "nuget_ai_linear_regression": {
+    "rmse": 0.9097,
+    "mae": 0.7278,
+    "r2": 0.7545
+  },
+  "mlnet_ols": {
+    "rmse": 0.9145,
+    "mae": 0.73,
+    "r2": 0.752
+  }
+}

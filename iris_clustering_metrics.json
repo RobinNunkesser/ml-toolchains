@@ -1,0 +1,21 @@
+{
+  "dataset": "iris",
+  "task": "cluster 150 flowers with 4 numeric features",
+  "setup": "full dataset, k=3, random_state/seed=42",
+  "manual_baseline": {
+    "silhouette": 0.5511916046195919,
+    "purity": 0.8866666666666667
+  },
+  "sklearn_kmeans": {
+    "silhouette": 0.5528190123564095,
+    "purity": 0.8933333333333333
+  },
+  "nuget_ai_kmeans": {
+    "silhouette": 0.5511916046195919,
+    "purity": 0.8866666666666667
+  },
+  "mlnet_kmeans": {
+    "silhouette": 0.5185675688773279,
+    "purity": 0.6666666666666666
+  }
+}

@@ -1,0 +1,9 @@
+@startuml
+object RegressionTree {
+    int[] NumericalSplitFeatureIndexes = [4, 4, 2]
+    double[] NumericalSplitThresholds = [0.50, 1.50, 0.50]
+    int[] LeftChild = [-1, -2, -3]
+    int[] RightChild = [1, 2, -4]
+    double[] LeafValues = [-0.51, 0.51, -0.52, 0.02]
+}
+@enduml
