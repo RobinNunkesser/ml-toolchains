@@ -12,6 +12,7 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[3]
 AIMA_PATH = ROOT / "artifacts" / "references" / "aima-python"
 CATGEN_PATH = ROOT / "artifacts" / "packages" / "python" / "pypi-catgen" / "src"
+RESTAURANT_PATH = ROOT / "artifacts" / "datasets" / "aima-restaurant"
 
 warnings.filterwarnings("ignore", message="no QP solver found on your system*")
 random.seed(0)
@@ -19,8 +20,9 @@ np.random.seed(0)
 
 sys.path.insert(0, str(AIMA_PATH))
 sys.path.insert(0, str(CATGEN_PATH))
+sys.path.insert(0, str(RESTAURANT_PATH))
 
-from catgen import (  # type: ignore
+from aima_restaurant import (  # type: ignore
     load_restaurant_aima12_dataset,
     generate_restaurant_full_observation_space,
     restaurant_classification_metrics,
